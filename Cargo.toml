@@ -21,7 +21,7 @@ inquire = "0.9"
 winreg  = "0.56"
 
 [dependencies.windows]
-version  = "0.62"
+version  = "0.101"
 features = [
   "Wdk_Storage_FileSystem",
   "Wdk_System_SystemInformation",
